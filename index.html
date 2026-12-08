@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>25 + 5 Clock</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <div class="clock-card">
+      <h1>25 + 5 Clock</h1>
+
+      <div class="length-controls">
+        <div class="control-group">
+          <div id="break-label" class="control-label">Break Length</div>
+          <div class="control-row">
+            <button id="break-decrement" class="icon-btn" type="button" aria-label="Decrease break length">
+              <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
+            </button>
+            <span id="break-length" class="length-value">5</span>
+            <button id="break-increment" class="icon-btn" type="button" aria-label="Increase break length">
+              <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <div id="session-label" class="control-label">Session Length</div>
+          <div class="control-row">
+            <button id="session-decrement" class="icon-btn" type="button" aria-label="Decrease session length">
+              <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
+            </button>
+            <span id="session-length" class="length-value">25</span>
+            <button id="session-increment" class="icon-btn" type="button" aria-label="Increase session length">
+              <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="timer-box">
+        <div id="timer-label" class="timer-label">Session</div>
+        <div id="time-left" class="time-left">25:00</div>
+      </div>
+
+      <div class="timer-actions">
+        <button id="start_stop" class="action-btn primary" type="button">
+          <i class="fa-solid fa-play" aria-hidden="true"></i>
+          <span>Start / Pause</span>
+        </button>
+        <button id="reset" class="action-btn secondary" type="button">
+          <i class="fa-solid fa-rotate-left" aria-hidden="true"></i>
+          <span>Reset</span>
+        </button>
+      </div>
+
+      <audio
+        id="beep"
+        preload="auto"
+        src="https://cdn.freecodecamp.org/testable-projects-fcc/audio/BeepSound.wav"
+      ></audio>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+  <script src="https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js"></script>
+</body>
+</html>
